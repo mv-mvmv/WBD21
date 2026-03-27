@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moje stránka o Indickém tygrovi</title>
+  <style>
+    .tab-switch, .tabs p { display: none; } /* schová inputy s classou tab-switch  a všechny odstavce uvnitř classy tabs */
+
+    #charakteristika:checked ~ .charakteristika { display: block; } /* zobrazí odstavec s classou XXX, který sousedí a následuje vybraný radio button s id XXX, XXX nahraďte vaší classou/id a zkopírujte pro každý odstavec */ 
+    #popis:checked ~ .popis { display: block; } /* zobrazí odstavec s classou XXX, který sousedí a následuje vybraný radio button s id XXX, XXX nahraďte vaší classou/id a zkopírujte pro každý odstavec */ 
+    #vyskyt:checked ~ .vyskyt { display: block; } /* zobrazí odstavec s classou XXX, který sousedí a následuje vybraný radio button s id XXX, XXX nahraďte vaší classou/id a zkopírujte pro každý odstavec */ 
+    body { margin: 0; }
+    section {
+        background-color: rgb(145, 69, 8);
+        padding: 12px;
+    }
+  h1 { text-align: center;}
+  .tabs {
+    max-width: 800px;
+    margin: 60px auto 60px auto;
+  }
+  .tabs p {
+    padding: 12px;
+    background-color: rgb(241, 132, 60);
+    border: 5px solid darkred;
+    border-radius: 24px;
+    margin: 0px;
+    font: size 24px;
+    min-height: 160px;
+  }
+  img { float:left; height: 150px;margin-right: 12px;}
+  .tab-head {
+    padding: 12px;
+    background-color: rgb(241, 132, 60);
+    border: 5px solid darkred;
+    border-radius: 24px 24px 0 0;
+    margin: 0px;
+    display: inline-block;
+    position: relative;
+    top: 5px;
+    left: 20px;
+
+    cursor: pointer;
+  }
+  .tab-switch:checked + label { border-bottom-color: rgb(241, 132, 60) ;}
+  .hneda {background: brown}
+  .gradient {background: linear-gradient(rgb(145, 69, 8),brown ); height: 100px;}
+  .akordeon p {
+  max-height: 0;
+  overflow: hidden;
+  background:rgb(241, 132, 60);
+  display: block;
+  max-width: 800px;
+  padding:  0 12px;
+  margin: auto;
+  transition: all 0.5s ease;
+
+
+  }
+  .akordeon input {display:none;}
+  .akordeon label {
+    cursor: pointer; 
+    background: linear-gradient(rgb(240, 126, 49),rgb(255, 172, 64),rgb(240, 126, 49));
+    color:white;
+    display: block;
+    max-width: 800px;
+    padding:  12px;
+    margin: auto;
+
+}
+  input[type="checkbox"]:checked + p { max-height: 200px;}
+
+</style>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="odkaz" href="index.html">zpět</a>
+  <section>
+    <h1>
+      Tygr Indický
+    </h1>
+
+    <div class="tabs">
+        <input type="radio" name="tab-switch" class="tab-switch" id="charakteristika"> 
+        <label class="tab-head" for="charakteristika">Charakteristika</label>
+        <input type="radio" name="tab-switch" class="tab-switch" id="popis">
+        <label class="tab-head" for="popis">Popis</label>
+        <input type="radio" name="tab-switch" class="tab-switch" id="vyskyt">
+        <label class="tab-head" for="vyskyt">Výskyt</label>
+      <p class="charakteristika"> 
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Karmazari_Pench_National_Park_1.jpg/960px-Karmazari_Pench_National_Park_1.jpg">
+        Tygr indický, také zvaný tygr bengálský, je regionální formou poddruhu tygra Panthera tigris tigris. V roce 2015 byla zpochybněna platnost většiny poddruhů tygra.Poddruhy tygr čínský, indočínský, malajský a ussurijský byly označeny za regionální formy Panthera tigris tigris.Následné analýzy celého genomu tygra ale znovu podpořily platnost poddruhu tygr ussurijský.Tygr indický obývá indický subkontinent a spolu s tygrem ussurijským je největší a nejmohutnější známou kočkovitou šelmou.
+      </p>
+      <p class="popis">
+        <img src="https://www.mundo.cz/sites/default/files/images/fauna-a-flora/tygr-indicky.jpg">
+       Hmotnost velkých dospělých samců se pohybuje většinou kolem 200–220 kg, vzácně až 260 kg. Samice váží většinou 100–130 kg, zřídka až 160 kg.Celková délka v přímé linii (včetně ocasu) dosahuje u velkých samců většinou 275–290 cm, vzácně až 305 cm. Celková délka samic činí 240–265 cm.Základní zbarvení je dosti variabilní, nejčastěji však matně naoranžovělé až lehce narudle-okrově plavé. Příčné pruhy jsou prakticky všude na těle zcela černé a nepříliš husté.
+      </p>
+      <p class="vyskyt">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c8/Panthera_tigris_tigris_and_Panthera_tigris_corbetti_distribution_map.png">
+        Tygr indický obývá Indii, Bangladéš, Nepál, Bhútán a Myanmar.[9] Jedná se o lesní šelmu. K životu potřebuje velké území člověkem nedotčené krajiny. Jedna samice potřebuje v minimálně 25 km2.Podle odhadu z roku 2008 se vyskytovalo ve volné přírodě 1790 až 2760 jedinců (v Indii 1170-1660, v Bangladéši 300-500, v Nepálu 100-370, v Bhútánu 70-80 a v Myanmaru 150).
+      </p>
+
+    </div>
+  </section>
+
+    <div class="gradient"></div>
+
+    <section class="hneda">
+     <div class="akordeon">
+     <label for="znaky">Znaky tygra Indického</label>
+     <input type="checkbox" id="znaky">
+    
+            <p>Nejcharakterističtějším znakem tygra je zbarvení jeho srsti, základní barva je žlutooranžová s tmavými příčnými pruhy, které na ocase přechází do kroužků, břicho zvířete je hodně světlé až bílé. Každý jedinec má svůj jedinečný vzor, podle něhož se dá odlišit od jiných jedinců. Tygr je vrcholovým predátorem, k lovu je vybaven silnými čelistmi a mohutnými zuby. Jeho špičáky měří 7 až 10 cm na délku a jsou tak nejdelšími mezi všemi žijícími kočkovitými šelmami. Na jazyku se nachází tvrdé papily, díky kterým je jazyk velmi hrubý a tygr s ním může “slízávat” maso z kostí kořisti.
+
+                Tygr je nejaktivnější v noci, kdy se vydává na lov, přes den většinou odpočívá ve stínu a v největším horku ho můžeme najít chladit se ve vodě, kterou má na rozdíl od dalších kočkovitých šelem velmi rád. Kromě toho, že výborně plave, také skvěle šplhá a dokáže skočit až na vzdálenost 8 až 10 m! Ve volné přírodě se tygr dožívá 8 až 10 let, výjimečně 20 let, mladá zvířata nejvíce ohrožují jiní tygři, dospělec už nemá přirozeného nepřítele kromě člověka. V zajetí se tygr dožívá 16 až 18 let, ve výjimečných případech až 26 let.
+            </p>
+    <label for="socialni">Sociální uspořádání</label>
+    <input type="checkbox" id="socialni">
+            <p>Tygr je samotářské zvíře, které si udržuje a hájí svoje teritorium. Velikost území tygra se liší podle typu prostředí a množství dostupné kořisti a pohybuje se mezi 64 a 200 km². Značkuje si ho močí, trusem a škrábanci zanechanými v kůře stromů. Společně žije jen matka se svými mláďaty.
+
+                Samčí teritorium je větší a často se překrývá s několika teritorii samic, se kterými se může pářit, přítomnost jiného samce netoleruje. Na svém území má oblíbená místa, kde se skrývá a odpočívá nebo loví.
+            </p>
+    <label for="komunikace">Komunikace a smysly</label>
+    <input type="checkbox" id="komunikace">
+            <p>Samotářský tygr komunikuje s dalšími jedinci nejčastěji prostřednictvím pachů. Ve svém teritoriu zanechává pachové značky na vhodných místech, jako jsou stromy, skály a kameny. Nejčastěji k tomu využívá moč, trus a otírání se kožichem o předměty. Z pachu dokáže tygr vyčíst věk, pohlaví a díky Jacobsonově orgánu (dutina s chemoreceptorickým epitelem v patře ústní dutiny) dokonce i stav zvířete vzhledem k rozmnožování.
+                 
+            </p>
+        </div>
+
+  </section>
+
+</body>
+</html>

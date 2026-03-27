@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galerie by ...</title>
+  <style>
+    body { 
+        background:rgb(103, 84, 156) ;
+    }
+    form {
+        background: rgb(202, 175, 238);
+        padding: 12px;
+        font-family:"Akaya Kanadaka";
+        border-radius: 24px;
+    }
+    p {
+        background-color:rgb(245, 214, 234) ;
+        padding: 12px;
+        margin: 12px ;
+        border-radius: 12px;
+        box-shadow: 1px 5px 10px black;
+    }
+    label {
+        width: 240px;
+        display: inline-block;
+    }
+    .tlacitko {
+        background-color: black;
+        color: white;
+        border-radius: 8px;
+        padding: 16px 32px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+    }
+    .tlacitko.hover {
+        scale:120%;
+    }
+
+  </style>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="odkaz" href="index.html">zpět</a>
+
+ <form>
+    <p>
+  <label for="jmeno">Vaše jméno*</label>
+  <input name="jmeno" id="jmeno" required >
+    </p>
+    <p>
+  <label for="sleep">Dneska jsem se dobře vyspala</label>
+  <input type="checkbox" name="sleep" id="sleep" >
+   </p>
+   <p>
+    <label for="mood">Moje dnešní nálada:</label>
+    blbá :(
+    <input type="radio" name="mood" value="5" >
+    <input type="radio" name="mood" value="4" >
+    <input type="radio" name="mood" value="3" >
+    <input type="radio" name="mood" value="2" >
+    <input type="radio" name="mood" value="1" >
+    skvělá :)
+      </p>
+      <p>
+    <label for="soubor">Foto</label>
+    <input type="file" name="soubor" id="soubor" >
+     </p>
+     <p>
+    <label for="barva">Moje oblíbená barva</label>
+    <input type="color" name="barva" id="barva" >
+    </p>
+    <p>
+     <label for="datum">Datum narození</label>
+     <input type="date" name="datum" id="datum" >
+         </p>
+         <p>
+    <label for="cislo">Oblíbené číslo</label>
+    <input type="number" name="cislo" id="cislo" >
+             </p>
+             <p>
+    <label for="heslo">Vaše heslo</label>
+    <input type="password" name="heslo" id="heslo" >
+         </p>
+    <input type="submit" value="Potvrdit" class="tlacitko">
+    <input type="reset" value="Smazat" class="tlacitko">
+    <input type="hidden" name="tajne" value="supersecret123">
+ </form>
+
+</body>
+</html>

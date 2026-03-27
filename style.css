@@ -1,0 +1,10 @@
+.odkaz {
+    display: inline-block;
+    padding: 12px 24px;
+    margin: 8px;
+    border-radius: 4px;
+    cursor: pointer;
+    background: black;
+    border: 5px solid yellow;
+    color: white;
+  }
